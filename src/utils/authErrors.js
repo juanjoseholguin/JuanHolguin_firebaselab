@@ -1,20 +1,23 @@
 export function getAuthErrorMessage(error) {
   const code = error?.code;
   if (!code) {
-    return "Algo salio mal. Intenta de nuevo.";
+    return "algo salio mal. intenta de nuevo. :c";
   }
   const messages = {
     "auth/invalid-credential":
-      "No pudimos entrar. Revisa que el correo y la clave sean correctos.",
+      "no pudimos entrar. revisa que el correo y la clave sean correctos porfa.",
     "auth/wrong-password":
-      "No pudimos entrar. Revisa que el correo y la clave sean correctos.",
+      "no pudimos entrar. revisa que el correo y la clave sean correctos :c.",
     "auth/user-not-found":
-      "No pudimos entrar. Revisa que el correo y la clave sean correctos.",
-    "auth/invalid-email": "Ese correo no tiene un formato valido.",
-    "auth/user-disabled": "Esta cuenta no esta disponible.",
-    "auth/too-many-requests": "Demasiados intentos. Espera un momento e intenta otra vez.",
-    "auth/email-already-in-use": "Ese correo ya tiene cuenta. Prueba iniciar sesion.",
-    "auth/weak-password": "Usa una clave un poco mas larga (al menos 6 caracteres).",
+      "no pudimos entrar. revisa que el correo y la clave sean correctos.",
+    "auth/invalid-email": "ese correo no tiene un formato valido jajaja.",
+    "auth/user-disabled": "esta cuenta no esta disponible.",
+    "auth/too-many-requests":
+      "demasiados intentos. espera un momentico e intenta otra vez.",
+    "auth/email-already-in-use":
+      "ese correo ya tiene cuenta. prueba iniciar sesion porfa.",
+    "auth/weak-password":
+      "usa una clave un poco mas larga (al menos 6 caracteres :D).",
   };
-  return messages[code] || "No se pudo completar. Intenta de nuevo.";
+  return messages[code] || "no se pudo completar. intenta de nuevo.";
 }
