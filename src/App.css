@@ -1,0 +1,25 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 320px;
+  margin: 16px auto;
+  text-align: left;
+}
+
+input,
+button {
+  padding: 8px;
+  font: inherit;
+}
+
+div {
+  padding: 8px;
+}
+
+.auth-error {
+  color: #b91c1c;
+  font-size: 0.9rem;
+  margin: 8px 0 0;
+  max-width: 320px;
+}
